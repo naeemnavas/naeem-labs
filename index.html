@@ -26,14 +26,14 @@
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
   /* Header */
-  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:border-color .2s}
   header.scrolled{border-color:var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
   .logo{font-size:1.35rem;text-decoration:none}
   .logo span{color:var(--brand-hi)}
   nav{display:flex;align-items:center;gap:28px}
-  nav a{text-decoration:none;color:var(--muted);font-size:.95rem}
-  nav a:hover{color:var(--ink)}
+  nav a{text-decoration:none;color:#1E293B;font-size:.95rem;font-weight:500}
+  nav a:hover{color:var(--brand)}
   .pill{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:500;text-decoration:none;font-size:.98rem;transition:background .2s,border-color .2s}
   .pill.primary{background:var(--brand);color:#fff}
   .pill.primary:hover{background:#5458E8}
@@ -43,7 +43,7 @@
 
   /* Hero */
   .hero{text-align:center;padding:110px 0 0;position:relative}
-  .hero::before{content:"";position:absolute;inset:0 0 auto 0;height:620px;background:radial-gradient(ellipse 55% 50% at 50% 0%,rgba(99,102,241,.12),transparent 70%);pointer-events:none}
+  .hero::before{content:"";position:absolute;inset:0 0 auto 0;height:620px;background:radial-gradient(ellipse 50% 45% at 50% 45%,rgba(99,102,241,.08),transparent 70%);pointer-events:none}
   .eyebrow{display:inline-block;font-size:.85rem;color:var(--brand-hi);border:1px solid rgba(129,140,248,.3);border-radius:999px;padding:6px 14px;margin-bottom:28px;position:relative}
   .hero h1{font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1.05;max-width:900px;margin:0 auto;position:relative}
   .hero h1 em{font-style:normal;color:var(--brand-hi)}
