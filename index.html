@@ -67,10 +67,19 @@
   .mini div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line);color:var(--muted)}
   .mini div strong{color:var(--ink);font-weight:600}
   .paid{color:var(--green)}.due{color:#B45309}
-  .phone{width:172px;margin:0 auto -27px;align-self:center;background:var(--bg);border:5px solid var(--ink);border-bottom:0;border-radius:26px 26px 0 0;padding:20px 14px 0;height:240px;font-size:.7rem;color:var(--muted)}
-  .phone b{display:block;font-family:"Red Hat Display";font-size:1.05rem;line-height:1.2;color:var(--ink);margin:8px 0 6px}
-  .phone .wa{display:block;background:#15803D;color:#fff;text-align:center;border-radius:999px;padding:8px;margin:12px 0 10px;font-weight:600}
-  .phone .map{display:block;border:1px solid var(--line);text-align:center;border-radius:999px;padding:7px;color:var(--ink)}
+  .web{flex:none;line-height:1.4;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.62rem;color:var(--muted);box-shadow:0 10px 24px -14px rgba(15,23,42,.25)}
+  .web .url{display:flex;align-items:center;gap:5px;padding:8px 10px;background:var(--surface2)}
+  .web .url i{width:7px;height:7px;border-radius:50%;background:#C3C9D8}
+  .web .url span{flex:1;margin-left:6px;background:var(--bg);border-radius:99px;padding:2px 10px}
+  .web .menu{display:flex;align-items:center;gap:10px;padding:8px 12px}
+  .web .menu b{margin-right:auto;color:var(--ink);font-size:.74rem}
+  .web .ban{position:relative;height:100px}
+  .web .ban svg{position:absolute;inset:0;width:100%;height:100%}
+  .web .ban div{position:absolute;left:12px;top:16px;width:52%}
+  .web .ban strong{display:block;font-family:"Red Hat Display";font-size:.98rem;line-height:1.15;color:#3B2A1A;margin-bottom:9px}
+  .web .ban em{font-style:normal;display:inline-block;background:#15803D;color:#fff;font-weight:600;border-radius:99px;padding:4px 10px}
+  .web .items{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:9px 12px 8px;text-align:center}
+  .web .items i{display:block;height:20px;border-radius:6px;margin-bottom:3px}
   .chat{display:grid;gap:12px;font-size:.84rem}
   .chat p{font-size:inherit;margin:0;padding:11px 15px;border-radius:16px;max-width:88%;line-height:1.5}
   .chat .q{background:var(--brand-hi);color:#fff;justify-self:end;border-bottom-right-radius:4px}
@@ -205,7 +214,15 @@
       </a>
       <a href="#websites">
         <div class="pic" aria-hidden="true">
-          <div class="phone">Your Business<b>What you do, in one clear line.</b>Open until 6 pm<span class="wa">Chat on WhatsApp</span><span class="map">Get directions</span></div>
+          <div class="web">
+            <div class="url"><i></i><i></i><i></i><span>oakandpine.example</span></div>
+            <div class="menu"><b>Oak &amp; Pine</b><span>Home</span><span>Products</span><span>Contact</span></div>
+            <div class="ban">
+              <svg viewBox="0 0 290 104" preserveAspectRatio="xMaxYMid slice"><rect width="290" height="104" fill="#F3E7D8"/><rect y="86" width="290" height="18" fill="#DCC3A3"/><rect x="246" y="12" width="30" height="34" rx="2" fill="#fff" stroke="#B98B5E" stroke-width="2"/><path d="M249 43l8-13 6 8 4-5 6 10z" fill="#9DB8A0"/><path d="M196 20h22l7 18h-36z" fill="#E9B872"/><path d="M207 38v48M199 86h16" stroke="#7A5636" stroke-width="2.5"/><rect x="222" y="54" width="58" height="22" rx="7" fill="#5F8575"/><rect x="216" y="64" width="70" height="17" rx="6" fill="#74998A"/><path d="M223 81v7M279 81v7" stroke="#7A5636" stroke-width="3"/></svg>
+              <div><strong>Furniture made for your home</strong><em>Chat on WhatsApp</em></div>
+            </div>
+            <div class="items"><span><i style="background:#D9E5DF"></i>Sofas</span><span><i style="background:#F0DEC6"></i>Tables</span><span><i style="background:#E3DDEE"></i>Beds</span></div>
+          </div>
         </div>
         <div class="cap"><h2>Websites</h2><span>Easy to find and easy to contact</span></div>
       </a>
