@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#FFFFFF; --surface:#F7F8FC; --surface2:#EEF0F7; --line:#E3E6EF;
@@ -50,40 +50,13 @@
   .hero .wrap>p{color:var(--muted);font-size:clamp(1.05rem,2vw,1.25rem);max-width:640px;margin:26px auto 38px;position:relative}
   .hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
 
-  /* Hero: the three services at a glance */
-  .bar{display:flex;gap:7px;padding:14px 18px;border-bottom:1px solid var(--line)}
-  .bar small{margin-left:auto;color:var(--dim);font-size:.75rem;line-height:11px}
-  .bar i{width:11px;height:11px;border-radius:50%;background:#D5D9E4}
-  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:72px;text-align:left;position:relative}
-  .trio a{display:flex;flex-direction:column;text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 14px 40px -18px rgba(15,23,42,.14);transition:border-color .2s,transform .2s}
-  .trio a:hover{border-color:var(--brand);transform:translateY(-3px)}
-  .trio a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
-  .pic{height:270px;background:var(--surface);border-bottom:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;justify-content:center}
-  .cap{padding:22px 24px 26px}
-  .cap h2{font-size:1.25rem}
-  .cap span{display:block;color:var(--muted);font-size:.95rem;margin-top:4px}
-  .mini{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:.8rem}
-  .mini>b{display:block;font-size:.9rem;margin-bottom:6px}
-  .mini div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line);color:var(--muted)}
-  .mini div strong{color:var(--ink);font-weight:600}
-  .paid{color:var(--green)}.due{color:#B45309}
-  .web{flex:none;line-height:1.4;background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.62rem;color:var(--muted);box-shadow:0 10px 24px -14px rgba(15,23,42,.25)}
-  .web .url{display:flex;align-items:center;gap:5px;padding:8px 10px;background:var(--surface2)}
-  .web .url i{width:7px;height:7px;border-radius:50%;background:#C3C9D8}
-  .web .url span{flex:1;margin-left:6px;background:var(--bg);border-radius:99px;padding:2px 10px}
-  .web .menu{display:flex;align-items:center;gap:10px;padding:8px 12px}
-  .web .menu b{margin-right:auto;color:var(--ink);font-size:.74rem}
-  .web .ban{position:relative;height:100px}
-  .web .ban svg{position:absolute;inset:0;width:100%;height:100%}
-  .web .ban div{position:absolute;left:12px;top:16px;width:52%}
-  .web .ban strong{display:block;font-family:"Red Hat Display";font-size:.98rem;line-height:1.15;color:#3B2A1A;margin-bottom:9px}
-  .web .ban em{font-style:normal;display:inline-block;background:#15803D;color:#fff;font-weight:600;border-radius:99px;padding:4px 10px}
-  .web .items{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:9px 12px 8px;text-align:center}
-  .web .items i{display:block;height:20px;border-radius:6px;margin-bottom:3px}
-  .chat{display:grid;gap:12px;font-size:.84rem}
-  .chat p{font-size:inherit;margin:0;padding:11px 15px;border-radius:16px;max-width:88%;line-height:1.5}
-  .chat .q{background:var(--brand-hi);color:#fff;justify-self:end;border-bottom-right-radius:4px}
-  .chat .a{background:var(--bg);border:1px solid var(--line);color:var(--ink);border-bottom-left-radius:4px}
+  /* Hero: real work */
+  .bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--surface)}
+  .bar i{width:10px;height:10px;border-radius:50%;background:#D5D9E4}
+  .show{position:relative;max-width:1040px;margin:72px auto 0}
+  .show img,.shot img{display:block;width:100%;height:auto}
+  .screen{border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 40px 90px -36px rgba(15,23,42,.35)}
+  .handset{position:absolute;right:-28px;bottom:-44px;width:196px;border:6px solid var(--ink);border-radius:28px;overflow:hidden;box-shadow:0 24px 50px -18px rgba(15,23,42,.5);background:var(--ink)}
 
   /* Sections */
   section{padding:130px 0}
@@ -104,15 +77,8 @@
   .art{background:linear-gradient(160deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:24px;padding:34px;min-height:360px;display:flex;flex-direction:column;justify-content:center;gap:14px;position:relative;overflow:hidden}
   .art::after{content:"";position:absolute;width:300px;height:300px;right:-120px;top:-120px;background:radial-gradient(circle,rgba(99,102,241,.10),transparent 70%)}
 
-  /* Art: form/app */
-  .form{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:12px;position:relative;z-index:1}
-  .form .t{font-family:"Red Hat Display";font-weight:700}
-  .field{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:12px;font-size:.82rem;color:var(--dim)}
-  .field span:last-child{background:var(--surface2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--ink)}
-  .field span.sel{border-color:var(--brand)}
-  .btnrow{display:flex;justify-content:flex-end;gap:8px;margin-top:4px}
-  .btnrow span{font-size:.78rem;padding:7px 14px;border-radius:999px;border:1px solid #D5D9E4;color:var(--muted)}
-  .btnrow span.go{background:var(--brand);border-color:var(--brand);color:#fff}
+  /* Art: screenshots */
+  .shot{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(15,23,42,.35)}
 
   /* Art: AI flow */
   .step{display:flex;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;position:relative;z-index:1}
@@ -124,14 +90,18 @@
   .ai{border-color:rgba(129,140,248,.5);box-shadow:0 0 0 4px rgba(99,102,241,.08)}
 
 
-  /* Art: website */
-  .site{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative;z-index:1}
-  .sbody{padding:20px;display:grid;gap:14px}
-  .sbody>strong{font-family:"Red Hat Display";font-size:1.45rem;line-height:1.2}
-  .sbody p{color:var(--muted);font-size:.88rem}
-  .snav{display:flex;gap:14px;font-size:.75rem;color:var(--dim)}.snav b{margin-right:auto;color:var(--ink)}
-  .scards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-  .scards span{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:18px 6px;text-align:center;font-size:.75rem;color:var(--muted)}
+
+  /* Recent work */
+  #work{background:var(--surface);border-block:1px solid var(--line);padding:110px 0}
+  #work .head{margin-bottom:56px}
+  .work{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 40px -22px rgba(15,23,42,.14)}
+  .work>div{padding:44px 40px}
+  .work>div+div{border-left:1px solid var(--line)}
+  .work .lg{height:60px;display:flex;align-items:center;gap:12px;margin-bottom:28px}
+  .work .lg img{display:block;max-width:100%}
+  .work .lg b{font-family:"Red Hat Display";font-size:1.4rem;color:#1F3860}
+  .work p{color:var(--muted);font-size:1.02rem}
+  .work em{font-style:italic;color:var(--ink)}
 
   /* Process */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:s}
@@ -141,18 +111,28 @@
   .steps p{color:var(--muted);font-size:.95rem}
 
   /* CTA */
-  .final{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:start;border-top:1px solid var(--line);padding-top:80px}
+  #contact{background:#0F172A;color:#fff;padding:110px 0}
+  .final{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:start}
   .final h2{font-size:clamp(2rem,4.5vw,3rem);line-height:1.1}
-  .final .say p{color:var(--muted);font-size:1.1rem;margin:18px 0 28px;max-width:420px}
+  .final .say p{color:#CBD5E1;font-size:1.1rem;margin:18px 0 28px;max-width:420px}
+  .final .pill.ghost{border-color:#475569;color:#fff}
+  .final .pill.ghost:hover{border-color:#fff}
+  .final .direct{display:block;margin-top:24px;color:#CBD5E1;text-decoration:none}
+  .final .direct strong{display:block;color:#fff;font-size:1.25rem;font-weight:600}
 
-  footer{padding:50px 0;color:var(--dim);font-size:.9rem}
-  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
-  footer a{text-decoration:none;color:var(--muted);margin-left:22px}
-  footer a:hover{color:var(--ink)}
-
+  footer{background:#0B1120;color:#94A3B8;font-size:.95rem;padding:72px 0 32px}
+  .cols{display:grid;grid-template-columns:1.7fr 1fr 1fr 1.4fr;gap:48px}
+  footer .logo{color:#fff}
+  footer .logo span{color:#A5B4FC}
+  footer .cols p{margin-top:14px;max-width:290px}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+  footer ul{list-style:none;display:grid;gap:10px}
+  footer a{text-decoration:none;color:#CBD5E1}
+  footer a:hover{color:#fff}
+  .legal{border-top:1px solid #1E293B;margin-top:56px;padding-top:24px;font-size:.88rem}
   .cform{display:grid;gap:16px}
   .cform .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .cform label{display:grid;gap:6px;font-size:.85rem;color:var(--muted);font-weight:500}
+  .cform label{display:grid;gap:6px;font-size:.85rem;color:#CBD5E1;font-weight:500}
   .cform input,.cform select,.cform textarea{font:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);border:1px solid #D5D9E4;border-radius:10px;padding:12px 14px;width:100%;outline:none;transition:border-color .2s,box-shadow .2s}
   .cform textarea{resize:vertical}
   .cform input:focus,.cform select:focus,.cform textarea:focus{border-color:var(--brand-hi);box-shadow:0 0 0 4px rgba(99,102,241,.15)}
@@ -161,7 +141,7 @@
   .cform-done{padding:24px 20px;border-radius:14px;background:var(--bg);border:1px solid #C7D2FE;color:var(--ink);text-align:center}
   .cform-done h3{margin:0 0 6px;font-size:1.1rem}
   .cform-done p{margin:0;font-size:.92rem;color:var(--muted)}
-  .cform-err{font-size:.85rem;color:#DC2626;margin:0}
+  .cform-err{font-size:.85rem;color:#FCA5A5;margin:0}
   .cform[hidden],.cform-done[hidden],.cform-err[hidden]{display:none}
   @media (max-width:560px){.cform .two{grid-template-columns:1fr}}
   /* Reveal on scroll */
@@ -170,9 +150,9 @@
 
   @media (max-width:900px){
     nav a:not(.pill){display:none}
-    .trio{grid-template-columns:1fr;max-width:440px;margin:56px auto 0}
+    .show{margin-top:52px}.handset{width:27%;right:-8px;bottom:-34px;border-width:4px;border-radius:18px}#contact{padding:80px 0}.cols{grid-template-columns:1fr 1fr;gap:40px 28px}
     .feature{grid-template-columns:1fr;gap:36px;margin-bottom:90px}.feature.flip .copy{order:0}
-    .steps{grid-template-columns:1fr 1fr}.final{grid-template-columns:1fr;gap:44px;padding-top:64px}
+    #work{padding:80px 0}.work{grid-template-columns:1fr}.work>div{padding:32px 28px}.work>div+div{border-left:0;border-top:1px solid var(--line)}.work .lg{margin-bottom:18px}.steps{grid-template-columns:1fr 1fr}.final{grid-template-columns:1fr;gap:44px}
     section{padding:90px 0}.hero{padding-top:70px}
   }
   @media (max-width:520px){.steps{grid-template-columns:1fr}}
@@ -185,6 +165,7 @@
     <a class="logo" href="#">Naeem <span>Labs</span></a>
     <nav>
       <a href="#services">Services</a>
+      <a href="#work">Our work</a>
       <a href="#process">Process</a>
       <a class="pill primary small" href="#contact">Talk to us</a>
     </nav>
@@ -201,37 +182,9 @@
       <a class="pill ghost" href="#services">See our services</a>
     </div>
 
-    <div class="trio reveal">
-      <a href="#software">
-        <div class="pic" aria-hidden="true">
-          <div class="mini"><b>Invoices</b>
-            <div><span>INV-104</span><strong>₹ 48,000</strong><span class="paid">Paid</span></div>
-            <div><span>INV-105</span><strong>₹ 32,500</strong><span class="paid">Paid</span></div>
-            <div><span>INV-106</span><strong>₹ 18,200</strong><span class="due">Due</span></div>
-          </div>
-        </div>
-        <div class="cap"><h2>Custom software</h2><span>Billing, orders, stock and reports</span></div>
-      </a>
-      <a href="#websites">
-        <div class="pic" aria-hidden="true">
-          <div class="web">
-            <div class="url"><i></i><i></i><i></i><span>oakandpine.example</span></div>
-            <div class="menu"><b>Oak &amp; Pine</b><span>Home</span><span>Products</span><span>Contact</span></div>
-            <div class="ban">
-              <svg viewBox="0 0 290 104" preserveAspectRatio="xMaxYMid slice"><rect width="290" height="104" fill="#F3E7D8"/><rect y="86" width="290" height="18" fill="#DCC3A3"/><rect x="246" y="12" width="30" height="34" rx="2" fill="#fff" stroke="#B98B5E" stroke-width="2"/><path d="M249 43l8-13 6 8 4-5 6 10z" fill="#9DB8A0"/><path d="M196 20h22l7 18h-36z" fill="#E9B872"/><path d="M207 38v48M199 86h16" stroke="#7A5636" stroke-width="2.5"/><rect x="222" y="54" width="58" height="22" rx="7" fill="#5F8575"/><rect x="216" y="64" width="70" height="17" rx="6" fill="#74998A"/><path d="M223 81v7M279 81v7" stroke="#7A5636" stroke-width="3"/></svg>
-              <div><strong>Furniture made for your home</strong><em>Chat on WhatsApp</em></div>
-            </div>
-            <div class="items"><span><i style="background:#D9E5DF"></i>Sofas</span><span><i style="background:#F0DEC6"></i>Tables</span><span><i style="background:#E3DDEE"></i>Beds</span></div>
-          </div>
-        </div>
-        <div class="cap"><h2>Websites</h2><span>Easy to find and easy to contact</span></div>
-      </a>
-      <a href="#ai">
-        <div class="pic" aria-hidden="true">
-          <div class="chat"><p class="q">Which invoices are still due?</p><p class="a">One: INV-106 for ₹18,200. Shall I draft a reminder?</p><p class="q">Yes, show me first.</p></div>
-        </div>
-        <div class="cap"><h2>AI for your software</h2><span>Works with the tools you already use</span></div>
-      </a>
+    <div class="show reveal">
+      <div class="screen"><div class="bar"><i></i><i></i><i></i></div><img src="images/billing-dashboard.webp" width="2000" height="1221" alt="Freight billing software showing invoices, payments received and jobs still to be billed"></div>
+      <div class="handset"><img src="images/mm-phone.webp" width="480" height="783" alt="MM Transports website on a phone"></div>
     </div>
   </div>
 </div>
@@ -251,16 +204,7 @@
         <p>When Excel gets messy or ready-made software doesn't fit, we build one that does, with only what your business needs.</p>
         <ul><li>Quotations, billing and payments</li><li>Orders, stock and job tracking</li><li>Reports, with separate access for owners and staff</li></ul>
       </div>
-      <div class="art">
-        <div class="form">
-          <div class="t">New Quotation</div>
-          <div class="field"><span>Customer</span><span class="sel">Select from list ▾</span></div>
-          <div class="field"><span>Service</span><span>Sea freight · FCL 20ft</span></div>
-          <div class="field"><span>Amount</span><span>₹ 48,000.00</span></div>
-          <div class="field"><span>Valid until</span><span>15 Jan 2027</span></div>
-          <div class="btnrow"><span>Save draft</span><span class="go">Convert to invoice →</span></div>
-        </div>
-      </div>
+      <div class="shot"><img src="images/billing-invoices.webp" width="1200" height="664" loading="lazy" alt="Invoice list showing paid and unpaid invoices"></div>
     </div>
 
     <div class="feature flip reveal" id="websites">
@@ -268,20 +212,9 @@
         <span class="label">Websites</span>
         <h3>A website that makes it easy to contact you.</h3>
         <p>A clear, fast website for your business, set up with everything customers need to find and reach you.</p>
-        <ul><li>WhatsApp button and enquiry form</li><li>Google Maps profile set up or connected</li><li>Page titles, keywords and content that search engines and AI tools can read</li><li>Professional email setup, like you@yourbusiness.com</li></ul>
+        <ul><li>Enquiries sent straight to the right person or team</li><li>Google Maps profile set up or connected</li><li>Page titles, keywords and content that search engines and AI tools can read</li><li>Professional email setup, like you@yourbusiness.com</li></ul>
       </div>
-      <div class="art">
-        <div class="site">
-          <div class="bar"><i></i><i></i><i></i><small>yourbusiness.com</small></div>
-          <div class="sbody">
-            <div class="snav"><b>Your Business</b><span>Services</span><span>About</span><span>Contact</span></div>
-            <strong>What you do, in one clear line.</strong>
-            <p>A short introduction that tells customers why they should call you.</p>
-            <div class="btnrow" style="justify-content:flex-start"><span class="go">Chat on WhatsApp</span><span>Get directions</span></div>
-            <div class="scards"><span>Service one</span><span>Service two</span><span>Service three</span></div>
-          </div>
-        </div>
-      </div>
+      <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="images/mm-website.webp" width="1200" height="690" loading="lazy" alt="MM Transports website home page"></div>
     </div>
 
     <div class="feature reveal" id="ai">
@@ -304,8 +237,20 @@
   </div>
 </section>
 
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="head reveal"><h2>Businesses we've worked with</h2><p>A few of the projects we've worked on.</p></div>
+    <div class="work reveal">
+      <div><div class="lg"><img src="images/v-connect.png" alt="" width="60" height="56"><b>V Connect</b></div><p>We built their <em>billing software</em>, taking each job from quotation to invoice.</p></div>
+      <div><div class="lg"><img src="images/mm-transports.png" alt="MM Transports" width="205" height="60"></div><p>We designed and built their <em>website</em>, so customers can find and contact them.</p></div>
+      <div><div class="lg"><img src="images/suracsh.svg" alt="Suracsh" width="205" height="56"></div><p>We support their team by developing new features for their <em>ERP software</em>.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- PROCESS -->
-<section id="process" style="padding-top:0">
+<section id="process">
   <div class="wrap">
     <div class="head reveal"><h2>How we work</h2></div>
     <div class="steps reveal">
@@ -318,13 +263,14 @@
 </section>
 
 <!-- CTA -->
-<section id="contact" style="padding-top:0">
+<section id="contact">
   <div class="wrap">
     <div class="final reveal">
       <div class="say">
         <h2>Tell us what you need.</h2>
         <p>Talking to us is free, and you'll get a fixed price before any work starts.</p>
         <a class="pill ghost" href="https://wa.me/918137877292?text=Hi%20Naeem%20Labs%2C%20I%27d%20like%20to%20discuss%20a%20project">Chat on WhatsApp</a>
+        <a class="direct" href="tel:+918137877292">Or call us<strong>+91 81378 77292</strong></a>
       </div>
       <div>
 
@@ -358,11 +304,13 @@
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="#" style="margin:0;color:var(--ink)">Naeem <span>Labs</span></a>
-    <div>
-      <a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a>
-      <span style="margin-left:22px">© 2026 Naeem Labs</span>
+    <div class="cols">
+      <div><a class="logo" href="#">Naeem <span>Labs</span></a><p>Custom software, websites and AI for growing businesses.</p></div>
+      <div><h3>Services</h3><ul><li><a href="#software">Custom software</a></li><li><a href="#websites">Websites</a></li><li><a href="#ai">AI for your software</a></li></ul></div>
+      <div><h3>Company</h3><ul><li><a href="#work">Our work</a></li><li><a href="#process">How we work</a></li><li><a href="https://www.linkedin.com/company/naeem-labs" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li><a href="tel:+918137877292">+91 81378 77292</a></li><li><a href="https://wa.me/918137877292">WhatsApp</a></li><li>Edakochi, Kochi,<br>Kerala 682010, India</li><li><a href="https://www.google.com/maps?cid=12723563901254125407" target="_blank" rel="noopener">Find us on Google Maps</a></li></ul></div>
     </div>
+    <div class="legal">© 2026 Naeem Labs</div>
   </div>
 </footer>
 
