@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Naeem Labs | Software & AI Automation for Logistics and Manufacturing</title>
-<meta name="description" content="Naeem Labs builds software and AI automation for logistics and manufacturing companies: faster billing, fewer errors, less manual work.">
-<meta property="og:title" content="Naeem Labs | Software & AI Automation for Logistics and Manufacturing">
-<meta property="og:description" content="Less paperwork, faster billing, fewer mistakes. Software and AI automation for logistics and manufacturing.">
+<title>Naeem Labs | Custom Software, Websites & AI for Growing Businesses</title>
+<meta name="description" content="Naeem Labs builds custom software and websites, and adds AI to the software businesses already use.">
+<meta property="og:title" content="Naeem Labs | Custom Software, Websites & AI for Growing Businesses">
+<meta property="og:description" content="Custom software, websites, and AI for the tools you already use.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,33 +47,34 @@
   .eyebrow{display:inline-block;font-size:.85rem;color:var(--brand-hi);border:1px solid rgba(129,140,248,.3);border-radius:999px;padding:6px 14px;margin-bottom:28px;position:relative}
   .hero h1{font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1.05;max-width:900px;margin:0 auto;position:relative}
   .hero h1 em{font-style:normal;color:var(--brand-hi)}
-  .hero p{color:var(--muted);font-size:clamp(1.05rem,2vw,1.25rem);max-width:640px;margin:26px auto 38px;position:relative}
+  .hero .wrap>p{color:var(--muted);font-size:clamp(1.05rem,2vw,1.25rem);max-width:640px;margin:26px auto 38px;position:relative}
   .hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
 
-  /* Product visual (dashboard) */
-  .stage{margin:80px auto 0;max-width:1040px;position:relative}
-  .window{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 40px 100px -30px rgba(79,70,229,.25),0 12px 40px rgba(15,23,42,.08);text-align:left}
+  /* Hero: the three services at a glance */
   .bar{display:flex;gap:7px;padding:14px 18px;border-bottom:1px solid var(--line)}
+  .bar small{margin-left:auto;color:var(--dim);font-size:.75rem;line-height:11px}
   .bar i{width:11px;height:11px;border-radius:50%;background:#D5D9E4}
-  .dash{display:grid;grid-template-columns:200px 1fr;min-height:400px}
-  .side{border-right:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;gap:6px}
-  .side b{font-family:"Red Hat Display";font-size:1rem;margin:0 10px 16px}
-  .side b span{color:var(--brand-hi)}
-  .side div{font-size:.86rem;color:var(--muted);padding:8px 10px;border-radius:8px}
-  .side div.on{background:rgba(99,102,241,.14);color:var(--ink)}
-  .main{padding:24px;display:grid;gap:18px;grid-template-columns:repeat(3,1fr);align-content:start}
-  .kpi{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:16px}
-  .kpi small{color:var(--dim);font-size:.78rem}
-  .kpi strong{display:block;font-family:"Red Hat Display";font-size:1.5rem;margin-top:2px}
-  .kpi .up{color:var(--green);font-size:.78rem}
-  .chart{grid-column:span 2;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:16px}
-  .chart small,.feed small{color:var(--dim);font-size:.78rem}
-  .bars{display:flex;align-items:flex-end;gap:10px;height:150px;margin-top:14px}
-  .bars span{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--brand-hi),rgba(99,102,241,.35))}
-  .feed{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px}
-  .row{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--muted)}
-  .dot{width:8px;height:8px;border-radius:50%;flex:none}
-  .tag{margin-left:auto;font-size:.7rem;padding:2px 8px;border-radius:999px}
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:72px;text-align:left;position:relative}
+  .trio a{display:flex;flex-direction:column;text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 14px 40px -18px rgba(15,23,42,.14);transition:border-color .2s,transform .2s}
+  .trio a:hover{border-color:var(--brand);transform:translateY(-3px)}
+  .trio a:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+  .pic{height:270px;background:var(--surface);border-bottom:1px solid var(--line);padding:26px 24px;display:flex;flex-direction:column;justify-content:center}
+  .cap{padding:22px 24px 26px}
+  .cap h2{font-size:1.25rem}
+  .cap span{display:block;color:var(--muted);font-size:.95rem;margin-top:4px}
+  .mini{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:.8rem}
+  .mini>b{display:block;font-size:.9rem;margin-bottom:6px}
+  .mini div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line);color:var(--muted)}
+  .mini div strong{color:var(--ink);font-weight:600}
+  .paid{color:var(--green)}.due{color:#B45309}
+  .phone{width:172px;margin:0 auto -27px;align-self:center;background:var(--bg);border:5px solid var(--ink);border-bottom:0;border-radius:26px 26px 0 0;padding:20px 14px 0;height:240px;font-size:.7rem;color:var(--muted)}
+  .phone b{display:block;font-family:"Red Hat Display";font-size:1.05rem;line-height:1.2;color:var(--ink);margin:8px 0 6px}
+  .phone .wa{display:block;background:#15803D;color:#fff;text-align:center;border-radius:999px;padding:8px;margin:12px 0 10px;font-weight:600}
+  .phone .map{display:block;border:1px solid var(--line);text-align:center;border-radius:999px;padding:7px;color:var(--ink)}
+  .chat{display:grid;gap:12px;font-size:.84rem}
+  .chat p{font-size:inherit;margin:0;padding:11px 15px;border-radius:16px;max-width:88%;line-height:1.5}
+  .chat .q{background:var(--brand-hi);color:#fff;justify-self:end;border-bottom-right-radius:4px}
+  .chat .a{background:var(--bg);border:1px solid var(--line);color:var(--ink);border-bottom-left-radius:4px}
 
   /* Sections */
   section{padding:130px 0}
@@ -81,7 +82,7 @@
   .head h2{font-size:clamp(2rem,4.5vw,3rem);line-height:1.1}
   .head p{color:var(--muted);font-size:1.1rem;margin-top:16px}
 
-  .feature{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;margin-bottom:120px}
+  .feature{scroll-margin-top:100px;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;margin-bottom:120px}
   .feature:last-child{margin-bottom:0}
   .feature.flip .copy{order:2}
   .label{font-size:.82rem;font-weight:600;color:var(--brand-hi);text-transform:uppercase;letter-spacing:.12em}
@@ -113,18 +114,15 @@
   .link{width:2px;height:14px;background:linear-gradient(var(--brand-hi),transparent);margin-left:35px;position:relative;z-index:1}
   .ai{border-color:rgba(129,140,248,.5);box-shadow:0 0 0 4px rgba(99,102,241,.08)}
 
-  /* Art: integrations */
-  .hub{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:center;justify-items:center}
-  .chip{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 10px;font-size:.88rem;font-weight:500;width:100%;text-align:center;color:var(--ink)}
-  .chip b{display:block;font-size:1.3rem;margin-bottom:2px}
-  .core{background:var(--brand);color:#fff;border:none;font-family:"Red Hat Display";font-weight:700;font-size:1rem;border-radius:18px;padding:22px 10px;box-shadow:0 10px 30px rgba(99,102,241,.35)}
 
-  /* Why */
-  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .why div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px}
-  .why h3{font-size:1.25rem;margin:14px 0 8px}
-  .why p{color:var(--muted);font-size:.97rem}
-  .why .ic{background:rgba(99,102,241,.14);color:var(--brand-hi)}
+  /* Art: website */
+  .site{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative;z-index:1}
+  .sbody{padding:20px;display:grid;gap:14px}
+  .sbody>strong{font-family:"Red Hat Display";font-size:1.45rem;line-height:1.2}
+  .sbody p{color:var(--muted);font-size:.88rem}
+  .snav{display:flex;gap:14px;font-size:.75rem;color:var(--dim)}.snav b{margin-right:auto;color:var(--ink)}
+  .scards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .scards span{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:18px 6px;text-align:center;font-size:.75rem;color:var(--muted)}
 
   /* Process */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:s}
@@ -134,33 +132,28 @@
   .steps p{color:var(--muted);font-size:.95rem}
 
   /* CTA */
-  .final{text-align:center;background:radial-gradient(ellipse 60% 80% at 50% 100%,rgba(99,102,241,.10),transparent 70%),var(--surface);border:1px solid var(--line);border-radius:32px;padding:64px 24px}
-  .final h2{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1;max-width:700px;margin:0 auto}
-  .final p{color:var(--muted);font-size:1.05rem;margin:14px auto 26px;max-width:520px}
+  .final{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:start;border-top:1px solid var(--line);padding-top:80px}
+  .final h2{font-size:clamp(2rem,4.5vw,3rem);line-height:1.1}
+  .final .say p{color:var(--muted);font-size:1.1rem;margin:18px 0 28px;max-width:420px}
 
   footer{padding:50px 0;color:var(--dim);font-size:.9rem}
   footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
   footer a{text-decoration:none;color:var(--muted);margin-left:22px}
   footer a:hover{color:var(--ink)}
 
-  .prow{display:grid;grid-template-columns:1.4fr 1fr 70px;gap:12px;align-items:center;font-size:.82rem;color:var(--ink);background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
-  .bar2{height:6px;background:#E3E6EF;border-radius:99px;overflow:hidden}.bar2 i{display:block;height:100%;background:var(--brand-hi);border-radius:99px}
-  .st{font-size:.75rem;color:var(--muted);text-align:right}
-  .cform{max-width:540px;margin:0 auto;text-align:left;display:grid;gap:12px}
+  .cform{display:grid;gap:16px}
   .cform .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .cform label{display:grid;gap:6px;font-size:.85rem;color:var(--muted);font-weight:500}
-  .cform input,.cform select,.cform textarea{font:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);border:1px solid #D5D9E4;border-radius:10px;padding:9px 12px;outline:none;transition:border-color .2s,box-shadow .2s}
+  .cform input,.cform select,.cform textarea{font:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);border:1px solid #D5D9E4;border-radius:10px;padding:12px 14px;width:100%;outline:none;transition:border-color .2s,box-shadow .2s}
   .cform textarea{resize:vertical}
   .cform input:focus,.cform select:focus,.cform textarea:focus{border-color:var(--brand-hi);box-shadow:0 0 0 4px rgba(99,102,241,.15)}
-  .cform button{border:none;cursor:pointer;justify-self:center;margin-top:6px;font:inherit;font-weight:600}
+  .cform button{border:none;cursor:pointer;justify-self:start;margin-top:6px;font:inherit;font-weight:600}
   .cform button:disabled{opacity:.65;cursor:wait}
-  .cform-done{max-width:540px;margin:0 auto;padding:24px 20px;border-radius:14px;background:var(--bg);border:1px solid #C7D2FE;color:var(--ink);text-align:center}
+  .cform-done{padding:24px 20px;border-radius:14px;background:var(--bg);border:1px solid #C7D2FE;color:var(--ink);text-align:center}
   .cform-done h3{margin:0 0 6px;font-size:1.1rem}
   .cform-done p{margin:0;font-size:.92rem;color:var(--muted)}
-  .cform-err{font-size:.85rem;color:#DC2626;text-align:center;margin:0}
+  .cform-err{font-size:.85rem;color:#DC2626;margin:0}
   .cform[hidden],.cform-done[hidden],.cform-err[hidden]{display:none}
-  .or{display:flex;align-items:center;gap:14px;max-width:620px;margin:28px auto 20px;color:var(--dim);font-size:.85rem}
-  .or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
   @media (max-width:560px){.cform .two{grid-template-columns:1fr}}
   /* Reveal on scroll */
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -168,13 +161,12 @@
 
   @media (max-width:900px){
     nav a:not(.pill){display:none}
-    .dash{grid-template-columns:1fr}.side{display:none}
-    .main{grid-template-columns:1fr 1fr}.chart{grid-column:span 2}.feed{grid-column:span 2}
+    .trio{grid-template-columns:1fr;max-width:440px;margin:56px auto 0}
     .feature{grid-template-columns:1fr;gap:36px;margin-bottom:90px}.feature.flip .copy{order:0}
-    .why{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}.final{grid-template-columns:1fr;gap:44px;padding-top:64px}
     section{padding:90px 0}.hero{padding-top:70px}
   }
-  @media (max-width:520px){.steps{grid-template-columns:1fr}.main{grid-template-columns:1fr}.chart,.feed{grid-column:auto}}
+  @media (max-width:520px){.steps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -184,9 +176,8 @@
     <a class="logo" href="#">Naeem <span>Labs</span></a>
     <nav>
       <a href="#services">Services</a>
-      <a href="#approach">Approach</a>
       <a href="#process">Process</a>
-      <a class="pill primary small" href="#contact">Get in touch</a>
+      <a class="pill primary small" href="#contact">Talk to us</a>
     </nav>
   </div>
 </header>
@@ -194,38 +185,36 @@
 <!-- HERO -->
 <div class="hero">
   <div class="wrap">
-    <span class="eyebrow">For Logistics &amp; Manufacturing</span>
-    <h1>Stop running your operations <em>by hand.</em></h1>
-    <p>We build software and AI automation for logistics and manufacturing companies, so billing, documents, stock and reports take minutes instead of hours, with fewer mistakes.</p>
+    <h1>Software, websites and AI for <em>growing businesses.</em></h1>
+    <p>We build custom software and websites, and add AI to the software you already use, so your team spends less time on manual work.</p>
     <div class="cta">
-      <a class="pill primary" href="#contact">Book a free consultation</a>
-      <a class="pill ghost" href="#services">See what we automate</a>
+      <a class="pill primary" href="#contact">Talk to us</a>
+      <a class="pill ghost" href="#services">See our services</a>
     </div>
 
-    <div class="stage reveal">
-      <div class="window">
-        <div class="bar"><i></i><i></i><i></i></div>
-        <div class="dash">
-          <div class="side">
-            <b>Naeem <span>Labs</span></b>
-            <div class="on">Overview</div><div>Shipments</div><div>Production</div><div>Inventory</div><div>Invoices</div><div>Automations</div><div>Reports</div>
-          </div>
-          <div class="main">
-            <div class="kpi"><small>Revenue this month</small><strong>₹8,42,500</strong><span class="up">▲ 18%</span></div>
-            <div class="kpi"><small>Orders on schedule</small><strong>96%</strong><span class="up">▲ 9%</span></div>
-            <div class="kpi"><small>Hours saved by AI</small><strong>64 hrs</strong><span class="up">▲ this month</span></div>
-            <div class="chart"><small>Monthly revenue</small>
-              <div class="bars"><span style="height:38%"></span><span style="height:52%"></span><span style="height:45%"></span><span style="height:63%"></span><span style="height:58%"></span><span style="height:72%"></span><span style="height:68%"></span><span style="height:84%"></span><span style="height:79%"></span><span style="height:95%"></span></div>
-            </div>
-            <div class="feed"><small>Automation activity</small>
-              <div class="row"><span class="dot" style="background:var(--green)"></span>Invoice #1042 sent<span class="tag" style="background:rgba(52,211,153,.12);color:var(--green)">Done</span></div>
-              <div class="row"><span class="dot" style="background:var(--brand-hi)"></span>Email → quotation<span class="tag" style="background:rgba(129,140,248,.14);color:var(--brand-hi)">AI</span></div>
-              <div class="row"><span class="dot" style="background:var(--amber)"></span>Payment reminder<span class="tag" style="background:rgba(251,191,36,.12);color:var(--amber)">Queued</span></div>
-              <div class="row"><span class="dot" style="background:var(--green)"></span>Daily report ready<span class="tag" style="background:rgba(52,211,153,.12);color:var(--green)">Done</span></div>
-            </div>
+    <div class="trio reveal">
+      <a href="#software">
+        <div class="pic" aria-hidden="true">
+          <div class="mini"><b>Invoices</b>
+            <div><span>INV-104</span><strong>₹ 48,000</strong><span class="paid">Paid</span></div>
+            <div><span>INV-105</span><strong>₹ 32,500</strong><span class="paid">Paid</span></div>
+            <div><span>INV-106</span><strong>₹ 18,200</strong><span class="due">Due</span></div>
           </div>
         </div>
-      </div>
+        <div class="cap"><h2>Custom software</h2><span>Billing, orders, stock and reports</span></div>
+      </a>
+      <a href="#websites">
+        <div class="pic" aria-hidden="true">
+          <div class="phone">Your Business<b>What you do, in one clear line.</b>Open until 6 pm<span class="wa">Chat on WhatsApp</span><span class="map">Get directions</span></div>
+        </div>
+        <div class="cap"><h2>Websites</h2><span>Easy to find and easy to contact</span></div>
+      </a>
+      <a href="#ai">
+        <div class="pic" aria-hidden="true">
+          <div class="chat"><p class="q">Which invoices are still due?</p><p class="a">One: INV-106 for ₹18,200. Shall I draft a reminder?</p><p class="q">Yes, show me first.</p></div>
+        </div>
+        <div class="cap"><h2>AI for your software</h2><span>Works with the tools you already use</span></div>
+      </a>
     </div>
   </div>
 </div>
@@ -234,16 +223,16 @@
 <section id="services">
   <div class="wrap">
     <div class="head reveal">
-      <h2>Built for how logistics and manufacturing actually run.</h2>
-      <p>We automate the paperwork, tracking and reporting your team does every day.</p>
+      <h2>Three ways we can help.</h2>
+      <p>Choose one, or combine them.</p>
     </div>
 
-    <div class="feature reveal">
+    <div class="feature reveal" id="software">
       <div class="copy">
-        <span class="label">For Logistics</span>
-        <h3>Quotations, invoices and shipping documents in minutes, not hours.</h3>
-        <p>Enter job details once and generate everything from it. No retyping into Excel, no missed charges, no delays in billing.</p>
-        <ul><li>Quotation to invoice in one click</li><li>Airway bills, shipping documents and job records</li><li>Customer and vendor details filled in automatically</li></ul>
+        <span class="label">Custom Software</span>
+        <h3>Software built around the way you work.</h3>
+        <p>When Excel gets messy or ready-made software doesn't fit, we build one that does, with only what your business needs.</p>
+        <ul><li>Quotations, billing and payments</li><li>Orders, stock and job tracking</li><li>Reports, with separate access for owners and staff</li></ul>
       </div>
       <div class="art">
         <div class="form">
@@ -257,77 +246,43 @@
       </div>
     </div>
 
-    <div class="feature flip reveal">
+    <div class="feature flip reveal" id="websites">
       <div class="copy">
-        <span class="label">For Manufacturing</span>
-        <h3>Track orders, stock and production without chasing spreadsheets.</h3>
-        <p>Know exactly where every order stands, what is in stock and what needs to be bought, all in one place, updated live.</p>
-        <ul><li>Production and job-card tracking</li><li>Inventory, raw materials and purchase orders</li><li>Low-stock alerts and delivery schedules</li></ul>
+        <span class="label">Websites</span>
+        <h3>A website that makes it easy to contact you.</h3>
+        <p>A clear, fast website for your business, set up with everything customers need to find and reach you.</p>
+        <ul><li>WhatsApp button and enquiry form</li><li>Google Maps profile set up or connected</li><li>Page titles, keywords and content that search engines and AI tools can read</li><li>Professional email setup, like you@yourbusiness.com</li></ul>
       </div>
       <div class="art">
-        <div class="form">
-          <div class="t">Production Orders</div>
-          <div class="prow"><span>PO-2318 · Steel brackets</span><span class="bar2"><i style="width:100%;background:var(--green)"></i></span><span class="st" style="color:var(--green)">Done</span></div>
-          <div class="prow"><span>PO-2319 · Panel frames</span><span class="bar2"><i style="width:68%"></i></span><span class="st">68%</span></div>
-          <div class="prow"><span>PO-2320 · Gear housing</span><span class="bar2"><i style="width:35%"></i></span><span class="st">35%</span></div>
-          <div class="prow"><span>PO-2321 · Fasteners</span><span class="bar2"><i style="width:8%;background:var(--amber)"></i></span><span class="st" style="color:var(--amber)">Low stock</span></div>
+        <div class="site">
+          <div class="bar"><i></i><i></i><i></i><small>yourbusiness.com</small></div>
+          <div class="sbody">
+            <div class="snav"><b>Your Business</b><span>Services</span><span>About</span><span>Contact</span></div>
+            <strong>What you do, in one clear line.</strong>
+            <p>A short introduction that tells customers why they should call you.</p>
+            <div class="btnrow" style="justify-content:flex-start"><span class="go">Chat on WhatsApp</span><span>Get directions</span></div>
+            <div class="scards"><span>Service one</span><span>Service two</span><span>Service three</span></div>
+          </div>
         </div>
       </div>
     </div>
 
-    <div class="feature reveal">
+    <div class="feature reveal" id="ai">
       <div class="copy">
-        <span class="label">AI Automation</span>
-        <h3>Let AI handle the work your team repeats every day.</h3>
-        <p>AI reads enquiry emails and documents, pulls out the details, and drafts quotations and follow-ups, while your team approves every step.</p>
-        <ul><li>Read emails and documents, extract the details</li><li>Draft quotations, replies and reports</li><li>Automatic reminders and follow-ups</li></ul>
+        <span class="label">AI for Your Existing Software</span>
+        <h3>Keep the software you use. Let AI do the typing.</h3>
+        <p>AI can read a document, fill in the details and wait for a person to approve them. We can also connect your tools to an AI assistant such as Claude, ChatGPT or Gemini, so you can ask questions and get work done in plain language.</p>
+        <ul><li>PDF to data entry, checked by your team</li><li>Draft quotations, replies and reports</li><li>We check that it's possible before you commit</li></ul>
       </div>
       <div class="art">
-        <div class="step"><span class="ic" style="background:rgba(56,189,248,.14)">1</span><div><b>New enquiry received</b><small>Email from customer</small></div><span class="ok">✓</span></div>
+        <div class="step"><span class="ic" style="background:rgba(56,189,248,.14)">1</span><div><b>PDF received</b><small>Supplier invoice</small></div><span class="ok">✓</span></div>
         <div class="link"></div>
-        <div class="step ai"><span class="ic" style="background:rgba(129,140,248,.18)">2</span><div><b>AI reads and extracts details</b><small>Items, quantities, route, dates</small></div><span class="ok">✓</span></div>
+        <div class="step ai"><span class="ic" style="background:rgba(129,140,248,.18)">2</span><div><b>AI fills in the fields</b><small>Supplier, items, amounts, dates</small></div><span class="ok">✓</span></div>
         <div class="link"></div>
-        <div class="step"><span class="ic" style="background:rgba(251,191,36,.14)">3</span><div><b>Quotation drafted</b><small>Ready for your approval</small></div><span class="ok">✓</span></div>
+        <div class="step"><span class="ic" style="background:rgba(251,191,36,.14)">3</span><div><b>Your team checks it</b><small>Correct anything, then approve</small></div><span class="ok" style="color:var(--amber)">Waiting</span></div>
         <div class="link"></div>
-        <div class="step"><span class="ic" style="background:rgba(52,211,153,.14)">4</span><div><b>Sent and follow-up scheduled</b><small>Reminder in 3 days</small></div><span class="ok" style="color:var(--amber)">●</span></div>
+        <div class="step"><span class="ic" style="background:rgba(52,211,153,.14)">4</span><div><b>Saved in your software</b><small>Only after approval</small></div></div>
       </div>
-    </div>
-
-    <div class="feature flip reveal">
-      <div class="copy">
-        <span class="label">Integrations & Insights</span>
-        <h3>See every shipment, order and payment in one place.</h3>
-        <p>Bring data from spreadsheets, email and the apps you already use into one system, with live dashboards that show what matters.</p>
-        <ul><li>WhatsApp, email and spreadsheet integrations</li><li>Live dashboards and reports</li><li>Move off scattered Excel files for good</li></ul>
-      </div>
-      <div class="art">
-        <div class="hub">
-          <div class="chip">WhatsApp</div>
-          <div class="chip">Email</div>
-          <div class="chip">Excel</div>
-          <div class="chip">Documents</div>
-          <div class="chip core">Your<br>System</div>
-          <div class="chip">Accounts</div>
-          <div class="chip">Calendar</div>
-          <div class="chip">AI</div>
-          <div class="chip">Reports</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHY -->
-<section id="approach" style="padding-top:0">
-  <div class="wrap">
-    <div class="head reveal">
-      <h2>Built to fit. Built to last.</h2>
-      <p>A straightforward way of working, with no surprises.</p>
-    </div>
-    <div class="why reveal">
-      <div><span class="ic">◎</span><h3>We know your industry</h3><p>We have built billing and operations software used daily by logistics businesses, so we speak your language.</p></div>
-      <div><span class="ic">▤</span><h3>Clear scope & pricing</h3><p>A written scope and a fixed price before any work begins. You always know what you're getting.</p></div>
-      <div><span class="ic">⟳</span><h3>Support after launch</h3><p>We set it up, train your team, and stay with you after go-live.</p></div>
     </div>
   </div>
 </section>
@@ -337,10 +292,10 @@
   <div class="wrap">
     <div class="head reveal"><h2>How we work</h2></div>
     <div class="steps reveal">
-      <div><h3>Discover</h3><p>We learn how your business runs today and where time is lost.</p></div>
-      <div><h3>Plan</h3><p>You get a clear scope, timeline and fixed price.</p></div>
-      <div><h3>Build</h3><p>Regular previews, so you can give feedback as it takes shape.</p></div>
-      <div><h3>Launch</h3><p>Setup, training and ongoing support for your team.</p></div>
+      <div><h3>Talk</h3><p>You tell us what you need. If it isn't possible or worth it, we'll say so.</p></div>
+      <div><h3>Plan</h3><p>You get a written list of what's included, a timeline and a fixed price.</p></div>
+      <div><h3>Build</h3><p>You see it as we build and tell us what to change.</p></div>
+      <div><h3>Launch</h3><p>We set it up and show your team how to use it.</p></div>
     </div>
   </div>
 </section>
@@ -349,8 +304,12 @@
 <section id="contact" style="padding-top:0">
   <div class="wrap">
     <div class="final reveal">
-      <h2>How many hours does your team lose to manual work?</h2>
-      <p>Tell us where the time goes. We'll show you what can be automated, free of charge.</p>
+      <div class="say">
+        <h2>Tell us what you need.</h2>
+        <p>Talking to us is free, and you'll get a fixed price before any work starts.</p>
+        <a class="pill ghost" href="https://wa.me/918137877292?text=Hi%20Naeem%20Labs%2C%20I%27d%20like%20to%20discuss%20a%20project">Chat on WhatsApp</a>
+      </div>
+      <div>
 
       <!-- Form sends to email via FormSubmit. Change the address after you get a domain email. -->
       <form class="cform" id="enquiryForm" action="https://formsubmit.co/naeemnavas2@gmail.com" method="POST">
@@ -366,7 +325,8 @@
           <label>Phone / WhatsApp<input type="tel" name="Phone" required></label>
           <label>Email<input type="email" name="email"></label>
         </div>
-        <label>What would you like to automate?<textarea name="Message" rows="3" placeholder="e.g. We create invoices manually in Excel and it takes hours every week" required></textarea></label>
+        <label>Service<select name="Service"><option>Custom software</option><option>Website</option><option>AI for existing software</option><option>Not sure yet</option></select></label>
+        <label>What do you need?<textarea name="Message" rows="3" placeholder="e.g. We create invoices manually in Excel and it takes hours every week" required></textarea></label>
         <p class="cform-err" id="formErr" hidden></p>
         <button class="pill primary" type="submit">Send enquiry</button>
       </form>
@@ -374,9 +334,7 @@
         <h3>Enquiry submitted</h3>
         <p>Thank you! We've received your details and will get back to you shortly.</p>
       </div>
-
-      <div class="or"><span>or</span></div>
-      <a class="pill ghost" href="https://wa.me/918137877292?text=Hi%20Naeem%20Labs%2C%20I%27d%20like%20to%20discuss%20a%20project">Chat on WhatsApp</a>
+      </div>
     </div>
   </div>
 </section>
