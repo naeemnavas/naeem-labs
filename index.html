@@ -274,12 +274,12 @@
       </div>
       <div>
 
-      <!-- Form sends to email via FormSubmit. Change the address after you get a domain email. -->
-      <form class="cform" id="enquiryForm" action="https://formsubmit.co/naeemnavas2@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New enquiry from naeemlabs website">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <!-- Form sends to naeem@naeemlabs.com via Web3Forms. The access key is meant to be public. -->
+      <form class="cform" id="enquiryForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="e1927684-965a-4534-a3e8-2dba3994d79f">
+        <input type="hidden" name="subject" value="New enquiry from naeemlabs.com">
+        <input type="hidden" name="from_name" value="Naeem Labs website">
+        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
         <div class="two">
           <label>Your name<input type="text" name="Name" required></label>
           <label>Company<input type="text" name="Company" required></label>
@@ -326,10 +326,11 @@
     const btn=f.querySelector('button[type="submit"]'),err=document.getElementById('formErr');
     btn.disabled=true;btn.textContent='Sending...';err.hidden=true;
     try{
-      const r=await fetch('https://formsubmit.co/ajax/naeemnavas2@gmail.com',{
+      const r=await fetch(f.action,{
         method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)
       });
-      if(!r.ok)throw new Error();
+      const d=await r.json();
+      if(!r.ok||!d.success)throw new Error();
       f.hidden=true;
       document.getElementById('formDone').hidden=false;
     }catch{
