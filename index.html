@@ -108,11 +108,9 @@
   .work{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 40px -22px rgba(15,23,42,.14)}
   .work>div{padding:44px 40px}
   .work>div+div{border-left:1px solid var(--line)}
-  .work .lg{height:60px;display:flex;align-items:center;gap:12px;margin-bottom:28px}
+  .work .lg{height:60px;display:flex;align-items:center;justify-content:center;gap:12px}
   .work .lg img{display:block;max-width:100%}
   .work .lg b{font-family:"Red Hat Display";font-size:1.4rem;color:#1F3860}
-  .work p{color:var(--muted);font-size:1.02rem}
-  .work em{font-style:italic;color:var(--ink)}
 
   /* Process */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:s}
@@ -126,8 +124,8 @@
   .final{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:start}
   .final h2{font-size:clamp(2rem,4.5vw,3rem);line-height:1.1}
   .final .say p{color:#CBD5E1;font-size:1.1rem;margin:18px 0 28px;max-width:420px}
-  .final .pill.ghost{border-color:#475569;color:#fff}
-  .final .pill.ghost:hover{border-color:#fff}
+  .final .pill.wa{background:#25D366;color:#0B1F14;font-weight:600}
+  .final .pill.wa:hover{background:#3BE07A}
   .final .direct{display:block;margin-top:24px;color:#CBD5E1;text-decoration:none}
   .final .direct strong{display:block;color:#fff;font-size:1.25rem;font-weight:600}
 
@@ -147,7 +145,7 @@
   .cform input,.cform select,.cform textarea{font:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);border:1px solid #D5D9E4;border-radius:10px;padding:12px 14px;width:100%;outline:none;transition:border-color .2s,box-shadow .2s}
   .cform textarea{resize:vertical}
   .cform input:focus,.cform select:focus,.cform textarea:focus{border-color:var(--brand-hi);box-shadow:0 0 0 4px rgba(99,102,241,.15)}
-  .cform button{border:none;cursor:pointer;justify-self:start;margin-top:6px;font:inherit;font-weight:600}
+  .cform button{border:none;cursor:pointer;justify-self:center;margin-top:6px;font:inherit;font-weight:600}
   .cform button:disabled{opacity:.65;cursor:wait}
   .cform-done{padding:24px 20px;border-radius:14px;background:var(--bg);border:1px solid #C7D2FE;color:var(--ink);text-align:center}
   .cform-done h3{margin:0 0 6px;font-size:1.1rem}
@@ -163,7 +161,7 @@
     nav a:not(.pill){display:none}
     .show{margin-top:52px}.handset{width:27%;right:-8px;bottom:-34px;border-width:4px;border-radius:18px}#contact{padding:80px 0}.cols{grid-template-columns:1fr 1fr;gap:40px 28px}
     .feature{grid-template-columns:1fr;gap:36px;margin-bottom:90px}.feature.flip .copy{order:0}
-    #work{padding:80px 0}.work{grid-template-columns:1fr}.work>div{padding:32px 28px}.work>div+div{border-left:0;border-top:1px solid var(--line)}.work .lg{margin-bottom:18px}.steps{grid-template-columns:1fr 1fr}.final{grid-template-columns:1fr;gap:44px}
+    #work{padding:80px 0}.work{grid-template-columns:1fr}.work>div{padding:32px 28px}.work>div+div{border-left:0;border-top:1px solid var(--line)}.steps{grid-template-columns:1fr 1fr}.final{grid-template-columns:1fr;gap:44px}
     section{padding:90px 0}.hero{padding-top:70px}
   }
   @media (max-width:520px){.steps{grid-template-columns:1fr}}
@@ -205,7 +203,6 @@
   <div class="wrap">
     <div class="head reveal">
       <h2>Three ways we can help.</h2>
-      <p>Choose one, or combine them.</p>
     </div>
 
     <div class="feature reveal" id="software">
@@ -251,11 +248,11 @@
 <!-- WORK -->
 <section id="work">
   <div class="wrap">
-    <div class="head reveal"><h2>Businesses we've worked with</h2><p>A few of the projects we've worked on.</p></div>
+    <div class="head reveal"><h2>Businesses we've worked with</h2></div>
     <div class="work reveal">
-      <div><div class="lg"><img src="images/v-connect.png" alt="" width="60" height="56"><b>V Connect</b></div><p>We built their <em>billing software</em>, taking each job from quotation to invoice.</p></div>
-      <div><div class="lg"><img src="images/mm-transports.png" alt="MM Transports" width="205" height="60"></div><p>We designed and built their <em>website</em>, so customers can find and contact them.</p></div>
-      <div><div class="lg"><img src="images/suracsh.svg" alt="Suracsh" width="205" height="56"></div><p>We support their team by developing new features for their <em>ERP software</em>.</p></div>
+      <div><div class="lg"><img src="images/v-connect.png" alt="" width="60" height="56"><b>V Connect</b></div></div>
+      <div><div class="lg"><img src="images/mm-transports.png" alt="MM Transports" width="205" height="60"></div></div>
+      <div><div class="lg"><img src="images/suracsh.svg" alt="Suracsh" width="205" height="56"></div></div>
     </div>
   </div>
 </section>
@@ -280,7 +277,7 @@
       <div class="say">
         <h2>Tell us what you need.</h2>
         <p>Talking to us is free, and you'll get a fixed price before any work starts.</p>
-        <a class="pill ghost" href="https://wa.me/918137877292?text=Hi%20Naeem%20Labs%2C%20I%27d%20like%20to%20discuss%20a%20project">Chat on WhatsApp</a>
+        <a class="pill wa" href="https://wa.me/918137877292?text=Hi%20Naeem%20Labs%2C%20I%27d%20like%20to%20discuss%20a%20project">Chat on WhatsApp</a>
         <a class="direct" href="tel:+918137877292">Or call us<strong>+91 81378 77292</strong></a>
       </div>
       <div>
